@@ -1,0 +1,17 @@
+no,check,lines,percent_of_lines,value_usd,treatment
+1,Exact duplicate line,2088,0.61,59877225,"Exclude, confirm with data owner"
+2,Missing quantity and amount,30,0.01,,Exclude
+3,Missing purchase date,17421,5.06,832895112,Use creation date
+4,Implausible purchase date,426,0.12,29118726,Use creation date
+5,Purchase date after entry date,19526,5.67,2612509190,Use creation date
+6,Total differs from quantity x price,617,0.18,10565531,Use recorded total
+7,Negative amount,1438,0.42,-171776032,Keep as reduction or correction
+8,Zero amount,7511,2.18,0,"Keep, exclude from price averages"
+9,Missing category,1017,0.30,20162860,Report as Uncategorized
+10,Supplier name with several codes,107962,31.34,23598560102,Review merge candidates
+11,Unknown or missing supplier,4509,1.31,2996667090,Exclude from supplier ranking
+12,Category code not in reference,2276,0.66,171907164,Report as Uncategorized
+13,Goods with a service category code,23069,6.70,1323830639,Exclude from goods analysis
+14,PO number used by several departments,17584,5.10,1169229430,Use department + PO number as key
+15,PO with several suppliers,3346,0.97,247962125,Review manually
+16,Unit price at least 10x the median,333,0.10,15851007,"Review, unit of measure may differ"
